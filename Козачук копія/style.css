@@ -1,0 +1,74 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fff0f5; 
+    color: #4a0e4e;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+header { 
+    background: white; 
+    padding: 40px 20px; 
+    text-align: center;
+    border-bottom: 5px solid #ff8fa3; 
+}
+.profile-img { 
+    width: 200px;
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 50%; 
+    border: 5px solid #4a0e4e; 
+    margin-bottom: 20px; 
+}
+h1 {
+    margin: 10px 0;
+    font-size: 2.5rem;
+}
+.subtitle {
+    font-size: 1.2rem;
+    color: #ff8fa3;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+.hero {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    background: white;
+    border-radius: 12px; 
+}
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    list-style: none; 
+    margin-top: 30px;
+}
+.nav-menu a {
+    display: inline-block;
+    background: #4a0e4e;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none; 
+    font-weight: bold;
+    border-radius: 25px; 
+    transition: all 0.3s ease; 
+}
+ body {
+            font-family: Arial, sans-serif;
+            background-color: whitesmoke;
+            color: rgb(197, 70, 127);
+            text-align: center;
+        }
+        
+       img {
+    width: 700px;
+    height: 700px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 8px;
+}
